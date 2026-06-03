@@ -1,0 +1,16 @@
+langchain
+langchain-core
+langchain-ollama
+langchain-chroma
+langchain-text-splitters
+
+pypdf
+
+chromadb
+
+jupyter
+ipykernel
+
+python-dotenv
+
+tqdm
